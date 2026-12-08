@@ -53,7 +53,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | Camtasia | [OBS Studio](https://obsproject.com/) |
 | Premiere Pro | [Kdenlive](https://kdenlive.org/), [OpenShot](https://openshot.org/), [FilmCraft](https://getartcraft.com/apps/filmcraft) |
 | Final Cut Pro | [Shotcut](https://shotcut.org/), [Olive](https://olivevideoeditor.org/) |
-| After Effects | [EffectCraft](https://getartcraft.com/apps/effectcraft), [Natron](https://natrongithub.github.io/) |
+| After Effects | [EffectCraft](https://getartcraft.com/apps/effectcraft), [HyperFrames](https://github.com/heygen-com/hyperframes), [Natron](https://natrongithub.github.io/) |
 | Adobe Animate | [AniCraft](https://getartcraft.com/apps/anicraft), [OpenToonz](https://opentoonz.github.io/) |
 | Audition | [Audacity](https://www.audacityteam.org/), [Ardour](https://ardour.org/), [SoundCraft](https://getartcraft.com/apps/soundcraft) |
 | Opus Clip | [Clips Kitty](https://github.com/ColinGPT9/clips-studio) |
