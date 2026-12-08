@@ -60,6 +60,7 @@ Discover open-source projects that replicate, replace, or provide similar functi
 | DaVinci Resolve | [Kinoklip](https://github.com/SeniorMatt/kinoklip) |
 | CapCut | [CutVoke](https://github.com/frankShan001/CutVoke) |
 | Flat.io / Noteflight | [Ploq](https://github.com/specialith/ploq-app) |
+| SoundSource | [Fader](https://github.com/pantafive/fader) |
 
 ## Productivity
 
